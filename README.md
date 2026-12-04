@@ -40,8 +40,15 @@ python reproduce.py report table1 --output results/retrained
 
 Replace `table1` with another table, `figure1`, or `all`. Table 2 reuses Table 5
 runs. Use `list --help` for filters and `run --help` for multi-machine sharding.
-The full matrix is 715 runs (~1,637 GPU-hours in the original logs).
+The full matrix is 739 runs (~1,683 GPU-hours in the original logs).
 GPU and software differences can affect the final digits.
+
+Table 3 includes `JS → normalized L2`. To retrain and report only that row:
+
+```sh
+python reproduce.py run table3 --method adaptive_l2 --gpus 0,1
+python reproduce.py report table3 --method adaptive_l2
+```
 
 ## Metrics
 

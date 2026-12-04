@@ -1,0 +1,258 @@
+[
+  {
+    "filename": "train/n01531178/n01531178_38944.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "14d8583a0773a2b776c25dddc3e12ab37b697a919308700b646771dd8e823140"
+  },
+  {
+    "filename": "train/n01614925/n01614925_1577.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "454bca93c5591eaad42745a42c1078f4fdf6ac154010c20b6d238af2a9e53af8"
+  },
+  {
+    "filename": "train/n01664065/n01664065_14484.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "c8705db6ca3fd1c7d2116ff4870c9c49006aac33445c351d89563b6575250441"
+  },
+  {
+    "filename": "train/n01667114/n01667114_2472.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "ee32bb8f31100276ff4d5dd8135ad4ebafe568cc7fe0a224724096c3fbe12198"
+  },
+  {
+    "filename": "train/n01667778/n01667778_10673.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "dc5d280020353573972a96525578391ccdfc78e5f6e863ad5fe712cfdd241143"
+  },
+  {
+    "filename": "train/n01685808/n01685808_4840.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "97fe234d04c22c41e43eac4b56ebf59387e2f5d11aa6120a3193c5d6c2e65056"
+  },
+  {
+    "filename": "train/n01687978/n01687978_3226.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "bcfb71ee37d719f53f6d63b316e41d4cdb6b02aaecb4f2f761d65e4725703bb1"
+  },
+  {
+    "filename": "train/n01698640/n01698640_22274.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "058a82df9305b3e75ee5104c1326a1afa94eafd6747a32e597370145b083fe5e"
+  },
+  {
+    "filename": "train/n01729977/n01729977_13978.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "9acb3c27868df5c84b3ab1b2beadc0f26997bfcf953e8ed4666d9ba3fac3c26f"
+  },
+  {
+    "filename": "train/n01729977/n01729977_9811.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "a4d0de8f195023bfedd93df1fe18d3cf314352d2e265d74b7d07137abaf24b54"
+  },
+  {
+    "filename": "train/n01739381/n01739381_10363.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "ecab695ad162e114979e61433d7ccd9b5184150443b8fbea1b3355bdf431c2a5"
+  },
+  {
+    "filename": "train/n01749939/n01749939_12333.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "959542dd5955d9af5e88587e643c1e2f857c0760c8aae2c477ab82bbc5458483"
+  },
+  {
+    "filename": "train/n01749939/n01749939_2070.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "173ddc041faaeeb0897ae47ffadb594c4f67fa0d13c8bc7225980ca96345bc91"
+  },
+  {
+    "filename": "train/n01751748/n01751748_4458.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "4ff1db338d3ddc01e7ecdddae24e2fd19d7c2b7bd81c53361b9cd919e81f7ccd"
+  },
+  {
+    "filename": "train/n01770081/n01770081_16679.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "0af358558d429470d4bee56b7f198a584e1a8764f60a6b30b4fe7e0141b8d9b8"
+  },
+  {
+    "filename": "train/n01775062/n01775062_1446.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "8f90fe08a990a998ea37e9ec841b61ac186e3029cffb1e394d590aeb7ec4179a"
+  },
+  {
+    "filename": "train/n01795545/n01795545_4403.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "717ef14bb84d9c61d2b0d06b1f9fb80cbb4304f5783aeca30f9242fb9e8a1c7c"
+  },
+  {
+    "filename": "train/n01824575/n01824575_2933.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "42c2986ee587eda6686b073baf40b5f273fb2aaa33108f3d4f84d43fabbcaf5d"
+  },
+  {
+    "filename": "train/n01847000/n01847000_39741.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "9ab55797d2a7d3ced758eb72b70c42b9b769a3f126e97b8d37749801424d96dc"
+  },
+  {
+    "filename": "train/n01860187/n01860187_945.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "5d4c009407d1c93781e7333dc5625e1018f8c40bcaaaea2fcb69ed947b46be75"
+  },
+  {
+    "filename": "train/n01877812/n01877812_450.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "aba3d68634ec8f498823f5640bc3ab48270fb879d1d5eba0ca00076adcc61ce8"
+  },
+  {
+    "filename": "train/n01924916/n01924916_691.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "a0e1dab41888e8e7e1b786aaf0ff2f5fd3d166e0e7bdc15b6bd5e52fee939a3d"
+  },
+  {
+    "filename": "train/n01930112/n01930112_23749.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "ef55d4015d1c78b38963bda00997f48de4120191a64a8218b9bfc7da6139a619"
+  },
+  {
+    "filename": "train/n01955084/n01955084_16431.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "c81a8ffd8123081fc5f471ed3c53ed1b04257c02e58c72027bc91eb0319b6f86"
+  },
+  {
+    "filename": "train/n01978287/n01978287_2019.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "a0fa82d172adf1be8b96e66cb532ca04842c8b55508cdc6a012abd613b6f8c46"
+  },
+  {
+    "filename": "train/n01978455/n01978455_4577.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "20fb54ebb62201938ea8f5184d229659e9f3f51db120fb5ae610823cc701ba07"
+  },
+  {
+    "filename": "train/n02006656/n02006656_3250.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "b4e2ffe231fb1d5796dc9ed77d316727f29924ef023e8a4808a5666739bb1a2a"
+  },
+  {
+    "filename": "train/n02013706/n02013706_6178.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "16484c02c8d5806ace2ab00c0fd73357b891885cca288157dbd630704dd71509"
+  },
+  {
+    "filename": "train/n02013706/n02013706_7880.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "63e968d2e0ef494dba51e32186a259eaaa3d7b84a78351b6631ed9e4bfaf8270"
+  },
+  {
+    "filename": "train/n02018207/n02018207_444.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "3424010a5df843788b623acb5c7bd02a556c64375280b9a32bb76718bea7f6aa"
+  },
+  {
+    "filename": "train/n02018207/n02018207_9713.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "9fc947285a01c47c5b94a999f72a48d63e4e2f83a4d21da35cdc6b3a56f26155"
+  },
+  {
+    "filename": "val/n01798484/ILSVRC2012_val_00025251.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "f335511077f1766e66e673fee8d63117eee94593afbf142b6f2d067756ecddb0"
+  }
+]

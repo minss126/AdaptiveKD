@@ -438,7 +438,7 @@ def _initialize_paired_resnet_shared_path(model, seed):
             continue
         if isinstance(module, (torch.nn.Conv2d, torch.nn.Linear)):
             digest = hashlib.sha256(
-                f"dxfl-paired-resnet|{int(seed)}|{module_name}".encode("utf-8")
+                f"paired-resnet|{int(seed)}|{module_name}".encode("utf-8")
             ).digest()
             module_seed = int.from_bytes(digest[:8], "little") % (2**63 - 1)
             generator = torch.Generator(device=module.weight.device)

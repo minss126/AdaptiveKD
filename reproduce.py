@@ -21,8 +21,10 @@ SECTIONS = ("table1", "table2", "table3", "table5", "table6", "table7", "figure1
 MODES = ("plain", "fixed01", "fixed03", "adaptive")
 SWEEP = ("fixed0", "fixed0.01", "fixed0.03", "fixed0.05", "fixed01", "fixed03", "fixed0.5", "fixed1", "fixed3")
 PARTITIONS = ("iid", "beta_0.1")
+ABLATION = ("adaptive", "adaptive_l2", "rprime_only", "db_only", "fixed1")
 LABELS = {
     "plain": "Plain", "fixed01": "Fixed 0.1", "fixed03": "Fixed 0.3", "adaptive": "Adaptive",
+    "adaptive_l2": "JS → normalized L2",
     "rprime_only": "w/o discrepancy (r′)", "db_only": "w/o reliability (d_b)", "fixed1": "Fixed (λ=1)",
     "byot": "BYOT baseline", "byot+": "BYOT + Adaptive",
     "fedacl_local": "FedACL local baseline", "fedacl_local+": "FedACL local + Adaptive",
@@ -89,7 +91,7 @@ def organize(cells, values):
     return {k: (statistics.mean(g.values()), statistics.pstdev(g.values()))
             for k, g in groups.items() if g.keys() == expected[k[0]]}
 
-def table_outputs(sections, g, output):
+def table_outputs(sections, g, output, method=None):
     output.mkdir(parents=True, exist_ok=True)
 
     def raw(section, model, ds, alg, part, mode):
@@ -136,9 +138,10 @@ def table_outputs(sections, g, output):
             emit(sec,header(regular_cols),view)
             emit("table2_unrounded",header(regular_cols),full)
         elif sec == "table3":
+            variants = (method,) if method else ABLATION
             emit(sec,header(regular_cols),[(LABELS[m], [
                 str(q(raw(sec,"resnet18",ds,"fedavg",p,m)[0],2)) for ds,p in regular_cols])
-                for m in ("adaptive","rprime_only","db_only","fixed1")])
+                for m in variants])
         elif sec == "table5":
             view = []
             for a in ALGORITHMS:
@@ -194,6 +197,8 @@ def figure_output(cells, lambdas, output):
 
 def report(args, manifest, sections):
     cells = cells_for(manifest, sections)
+    if args.method:
+        cells = [c for c in cells if c["method"] == args.method]
     ids = {c["run"] for c in cells}
     lam_ids = {c["run"] for c in cells if c["section"] == "figure1"}
     if args.reference:
@@ -213,7 +218,7 @@ def report(args, manifest, sections):
     if any(len(scores[name]) != 30 for name in ids):
         raise ValueError("A run is missing final-window observations")
     values = {name: statistics.mean(scores[name]) for name in ids}
-    table_outputs(sections,organize(cells,values),args.output)
+    table_outputs(sections,organize(cells,values),args.output,args.method)
     if lam_ids:
         figure_output(cells,lambdas,args.output)
 
@@ -294,6 +299,7 @@ def main():
     p.add_argument("--dataset",choices=DATASETS)
     p.add_argument("--seed",type=int,choices=range(3))
     p.add_argument("--run-id",help="Restrict to a run ID printed by list")
+    p.add_argument("--method",choices=ABLATION,help="Restrict Table 3 to one ablation variant")
     p.add_argument("--show-config",action="store_true",help="Print selected launch recipes as JSON with list")
     p.add_argument("--historical-gpu",help="Restrict to recipes originally run on this GPU model")
     p.add_argument("--shard",default="0/1",help="Zero-based shard, e.g. 1/4")
@@ -308,6 +314,8 @@ def main():
     p.add_argument("--check-data",action="store_true",help="Include dataset validation in check")
     p.add_argument("--verify-pixels",action="store_true",help="Also hash all decoded pixels in folder datasets")
     a = p.parse_args()
+    if a.method and a.section != "table3":
+        p.error("--method is only supported with table3")
     for k in ("results","output","data_root","tiny_data","imagenet_data"):
         if getattr(a,k) is not None:
             setattr(a,k,getattr(a,k).resolve())
@@ -331,6 +339,7 @@ def main():
         if (not a.dataset or c["dataset"] == a.dataset)
         and (a.seed is None or c["seed"] == a.seed)
         and (not a.run_id or c["run"] == a.run_id)
+        and (not a.method or c["method"] == a.method)
         and (not a.historical_gpu or manifest["runs"][c["run"]]["historical_gpu"] == a.historical_gpu)
     })[shard::total]
     if not jobs:
