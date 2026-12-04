@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+logs/
+results/
+wandb/
+*.pkl
+*.pt
